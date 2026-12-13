@@ -8,7 +8,7 @@
     "build": "wxt build",
     "postinstall": "wxt prepare",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run --config src/ui/vitest.config.ts",
+    "test": "vitest run --config vitest.config.ts",
     "zip": "wxt zip"
   },
   "dependencies": {

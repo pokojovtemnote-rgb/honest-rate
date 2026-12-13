@@ -3,7 +3,7 @@ import {
   createOzonTitleReader,
   matchingProductTitle,
   productTitle,
-} from "./productTitle";
+} from "../src/ui/productTitle";
 
 it("берёт название текущего товара из состояния карточки", () => {
   expect(
